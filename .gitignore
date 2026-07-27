@@ -8,10 +8,6 @@ __pycache__/
 # Temporary files
 tmp/
 
-# Course handout and generated PDF report
-Project-4.pdf
-Report.pdf
-
 # Duplicate, historical, and verification-only supporting files
 Project-4 Extra Stuff/*.md
 Project-4 Extra Stuff/*.txt
