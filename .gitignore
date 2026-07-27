@@ -1,0 +1,20 @@
+# Local Python environments and caches
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Temporary files
+tmp/
+
+# Course handout and generated PDF report
+Project-4.pdf
+Report.pdf
+
+# Duplicate, historical, and verification-only supporting files
+Project-4 Extra Stuff/*.md
+Project-4 Extra Stuff/*.txt
+Project-4 Extra Stuff/verify_*.py
+Project-4 Extra Stuff/check_pages.py
+Project-4 Extra Stuff/optimize_*.py
